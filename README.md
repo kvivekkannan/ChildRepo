@@ -1,2 +1,2 @@
-# ChildRepo
-Child Repository
+# ParentRepo
+Parent Repository
